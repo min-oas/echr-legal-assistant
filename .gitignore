@@ -1,0 +1,32 @@
+# ── Secrets — never commit these ──────────────────────────────────────────
+.env
+*.env
+api key.txt
+api_key.txt
+*.key
+
+# ── FAISS indexes — hundreds of MB, rebuild with createdb_new.py ─────────
+faiss_index_massive/
+faiss_index_massive_new/
+*.faiss
+*.pkl
+
+# ── Raw and intermediate data ────────────────────────────────────────────
+echr_data/
+echr_clean_data/
+
+# ── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ── Editors and OS ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
